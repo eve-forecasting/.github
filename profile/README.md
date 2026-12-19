@@ -6,7 +6,7 @@ Modelos de probabilidade para futebol, medidos de forma honesta: sem vazamento d
 
 | Projeto | O que é | Situação |
 |---|---|---|
-| [dupla-chance-backtest](https://github.com/evertonreis1/dupla-chance-backtest) | Probabilidades para 1X2 e Dupla Chance, com decisão 1h antes do jogo e backtest auditado | teste ao vivo congelado desde 19/12/2026 |
+| [dupla-chance-backtest](https://github.com/eve-forecasting/dupla-chance-backtest) | Probabilidades para 1X2 e Dupla Chance, com decisão 1h antes do jogo e backtest auditado | teste ao vivo congelado desde 19/12/2026 |
 
 ## Como trabalhamos
 
