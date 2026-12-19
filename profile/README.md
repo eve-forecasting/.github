@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/eve-forecasting/.github/main/logo.png" width="96" alt="Eve Forecasting">
-
 # Eve Forecasting
 
 Modelos de probabilidade para futebol, medidos de forma honesta: sem vazamento de dados, sempre comparados ao mercado e com teste cego antes de qualquer conclusão.
