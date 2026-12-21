@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=26&color=1F9D6B&center=true&vCenter=true&width=600&height=50&pause=1200&lines=Probabilities+for+football;Out-of-sample+validation;Custom-built+systems" alt="Probabilities for football. Out-of-sample validation. Custom-built systems.">
+  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=26&color=1F9D6B&center=true&vCenter=true&width=600&height=50&pause=1200&lines=Probabilities+for+football;Out-of-sample+validation;Custom-built+systems" alt="Probabilities for sports. For bookies and betting syndicates. Custom-built systems.">
 </p>
 
 <p align="center">
