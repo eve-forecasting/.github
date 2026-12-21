@@ -2,11 +2,7 @@
 
 **Modelos de probabilidade para mercados de futebol**, construídos com dados point-in-time (só o que existia antes de cada jogo), calibrados e comparados às odds reais do mercado.
 
-<p>
-  <a href="https://eve-forecasting.github.io"><img alt="Site" src="https://img.shields.io/badge/site-eve--forecasting.github.io-2DD4BF?style=flat-square&labelColor=0B1F3A"></a>
-  <img alt="Python" src="https://img.shields.io/badge/Python-LightGBM-2DD4BF?style=flat-square&labelColor=0B1F3A">
-  <img alt="Futebol" src="https://img.shields.io/badge/futebol-escanteios%20%C2%B7%20cart%C3%B5es-2DD4BF?style=flat-square&labelColor=0B1F3A">
-</p>
+🌐 [eve-forecasting.github.io](https://eve-forecasting.github.io)
 
 ## Projetos
 
